@@ -1,5 +1,6 @@
 import std.string
 from std.test import assert_eq_str, assert_true
+from "github.com/martian56/raven-color" import set_enabled
 from "./lib" import Table
 
 fun test_plain_render() {
@@ -11,6 +12,7 @@ fun test_plain_render() {
 }
 
 fun test_colored_header_has_bold() {
+    set_enabled(true)
     let t = Table.new(["A", "B"])
     t.row(["1", "2"])
     let out = t.render()
