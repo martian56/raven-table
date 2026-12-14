@@ -32,3 +32,10 @@ fun test_ragged_row_is_padded() {
     let out = t.render()
     assert_eq_str(out, "A  B  C\n-  -  -\n1  2")
 }
+
+fun test_accented_cells_align() {
+    let t = Table.new(["Name", "City"]).plain()
+    t.row(["Zoë", "Málaga"])
+    t.row(["Bob", "Oslo"])
+    assert_eq_str(t.render(), "Name  City\n----  ------\nZoë   Málaga\nBob   Oslo")
+}
