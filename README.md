@@ -10,7 +10,7 @@ the bold header.
 
 ```toml
 [dependencies]
-"github.com/martian56/raven-table" = "v0.7.0"
+"github.com/martian56/raven-table" = "v0.8.0"
 ```
 
 That pulls in raven-color as well.
